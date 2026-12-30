@@ -8,11 +8,13 @@ public class Dois {
   }
 
   public void saque(double saque) {
-    double taxa = (saque * 0.05);
+    double taxa = valorTaxa(saque);
+    if (!Double.isFinite(saque) || saque <= 0 || saque + taxa > total) throw new IllegalArgumentException();
     this.total -= (saque + taxa);
   }
 
   public void deposito(double valor) {
+    if (valor <= 0 || !Double.isFinite(total + valor)) throw new IllegalArgumentException();
     this.total += valor;
   }
 

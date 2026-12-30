@@ -8,7 +8,8 @@ public class Calculos {
     eq1 = lado1 + lado2;
     eq2 = lado1 + lado3;
     eq3 = lado2 + lado3;
-    if (eq1 < lado3 || eq2 < lado2 || eq3 < lado1) {
+    if (!Float.isFinite(lado1) || !Float.isFinite(lado2) || !Float.isFinite(lado3)
+                || eq1 <= lado3 || eq2 <= lado2 || eq3 <= lado1) {
       result = "Isso não é um triângulo";
       return result;
     } else if (lado1 == lado2 && lado2 == lado3) {
