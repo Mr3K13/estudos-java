@@ -10,10 +10,10 @@ public class umm {
     x.a = (sc.nextInt());
 
     System.out.print("Qual o segundo valor do cateto? ");
-    Scanner sx = new Scanner(System.in);
-    x.b = (sx.nextInt());
+
+    x.b = (sc.nextInt());
     x.Hypotenusa();
-    sx.close();
+
     sc.close();
   }
 }

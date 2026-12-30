@@ -8,7 +8,7 @@ public class Calculos {
         INSS = bruto * 0.10;
         FGTS = bruto * 0.11;
         if (bruto <= 900) {
-            IR = 1;
+            IR = 0;
             liquido = bruto - (INSS);
             desconto = (bruto * IR) + (INSS);
             return liquido;
